@@ -12,7 +12,7 @@ Every year, 1.27 million people die in road accidents, 90% of which are down to 
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.  See deployment for notes on how to deploy the project on a live system.
 
 ### Folder Structure
-There are primarily two key folders of interest in this repo: [deployment](https://github.com/benedictquartey/RollE/tree/master/deployment) and [development](https://github.com/benedictquartey/RollE/tree/master/development).
+There are primarily two key folders of interest in this repo: [deployment](https://github.com/benedictquartey/RollE/tree/master/deployment) and [development](https://github.com/benedictquartey/RollE/tree/master/development%20).
 Both these folders contain the same files, however they are structured differently.
 
 The files in development are structured into the logical layers of the system to aide in working on code that contribute to a similar broader goal. 
